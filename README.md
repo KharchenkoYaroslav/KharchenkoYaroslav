@@ -2,13 +2,15 @@
 
 I’m [**Yaroslav**](https://www.linkedin.com/in/kharchenko-yaroslav-1149313a0), a **Full Stack Developer** and a Computer Science student at **KPI** based in Kyiv, Ukraine.
 
-I am passionate about creating scalable web applications using microservices. 
+I am passionate about creating web applications using Node.js. 
 
-I enjoy working with servers build on Nest.js using NX-based monorepositories, or Next.js for smaller projects. 
+For my applications, I use NX-based monorepositories or Next.js for smaller projects. 
 
-I also enjoy creating visualizations for my APIs using React, and I plan to learn React Native as well.
+My favorite backend framework is Nest.js, mostly due to how well-structured it is.
 
-My current favorite project is [schedule-app](https://github.com/KharchenkoYaroslav/schedule-app).
+As for visualizations for my APIs, I am using React, and I plan to learn React Native as well.
+
+I currently have 2 big projects: [schedule-app](https://github.com/KharchenkoYaroslav/schedule-app) - educational scheduling platform, and [3d-print-hub](https://github.com/KharchenkoYaroslav/3d-print-hub) - 3D models hub platform; besides them, I have a few smaller projects and archived ones that were used as a basis for other projects. 
 
 ### ૮( ꩜ ◡ ꩜ )ა: My Tech Stack
 
@@ -18,12 +20,13 @@ My current favorite project is [schedule-app](https://github.com/KharchenkoYaros
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3" />
 </p>
 
 ### ૮( ꩜ ᗜ ꩜ )ა: Future plans
 
-I plan to utilize my existing project, [BubbleMediaAPI](https://github.com/KharchenkoYaroslav/BubbleMediaAPI), to develop a music application. 
-It will use MinIO instead of Google Drive for file storage and feature a React Native mobile client.
+I plan to extend my existing project, [travelling-salesman](https://github.com/KharchenkoYaroslav/travelling-salesman), to make an AI tools hub app.
 
-In the future, I also plan to create a university platform for IT projects. 
-This will be a hybrid model combining GitHub repository integration with a Facebook-like social structure for local communities (such as universities, colleges, companies, or cities). My goal with this project is to gain experience using OAuth and Webhooks.
+In the future, I also plan to gain experience using OAuth and Webhooks for my backend skills and try React Native for my frontend skills.
