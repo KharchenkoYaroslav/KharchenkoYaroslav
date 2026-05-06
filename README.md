@@ -10,8 +10,6 @@ My favorite backend framework is Nest.js, mostly due to how well-structured it i
 
 As for visualizations for my APIs, I am using React, and I plan to learn React Native as well.
 
-I currently have 2 big projects: [schedule-app](https://github.com/KharchenkoYaroslav/schedule-app) - educational scheduling platform, and [3d-print-hub](https://github.com/KharchenkoYaroslav/3d-print-hub) - 3D models hub platform; besides them, I have a few smaller projects and archived ones that were used as a basis for other projects. 
-
 ### ૮( ꩜ ◡ ꩜ )ა: My Tech Stack
 
 <p align="left">
@@ -27,6 +25,4 @@ I currently have 2 big projects: [schedule-app](https://github.com/KharchenkoYar
 
 ### ૮( ꩜ ᗜ ꩜ )ა: Future plans
 
-I plan to extend my existing project, [travelling-salesman](https://github.com/KharchenkoYaroslav/travelling-salesman), to make an AI tools hub app.
-
-In the future, I also plan to gain experience using OAuth and Webhooks for my backend skills and try React Native for my frontend skills.
+I plan to gain experience using OAuth and Webhooks for my backend skills and try React Native for my frontend skills.
